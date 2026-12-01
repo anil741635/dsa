@@ -1,0 +1,13 @@
+class Solution {
+    ArrayList<Integer> nthRowOfPascalTriangle(int n) {
+        // code here
+        ArrayList<Integer> list=new ArrayList<>();
+       int val=1;
+       list.add(val);
+       for(int i=1;i<n;i++){
+           val=val*(n-i)/i;
+           list.add(val);
+       }
+       return list;
+    }
+}
