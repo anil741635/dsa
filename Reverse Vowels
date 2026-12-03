@@ -1,0 +1,21 @@
+class Solution {
+    public String modify(String s) {
+        // code here
+        int i=0,j=s.length()-1;
+        char[] ch=s.toCharArray();
+        while(i<j){
+            if("aeiou".indexOf(ch[i])!=-1){
+                if("aeiou".indexOf(ch[j])!=-1){
+                        char temp=ch[i];
+                        ch[i]=ch[j];
+                        ch[j]=temp;
+                        i++;
+                        j--;
+                }
+                else j--;
+            }
+            else i++;
+        }
+        return new String(ch);
+    }
+}
